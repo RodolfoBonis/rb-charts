@@ -34,6 +34,11 @@ spec:
     roles:
       {{- toYaml . | nindent 6 }}
   {{- end }}
+  {{- with .Values.cnpg.customQueries }}
+  monitoring:
+    customQueriesConfigMap:
+      {{- toYaml . | nindent 6 }}
+  {{- end }}
   bootstrap:
     initdb:
       database: {{ include "postgres.cnpgDatabase" . }}

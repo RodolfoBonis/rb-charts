@@ -16,6 +16,10 @@ replicas: 1
 # `type: Recreate` for single-writer RWO volumes or memory-heavy pods that can't run twice.
 strategy: {}
 
+# Optional container lifecycle hooks. Use `preStop: { sleep: { seconds: 5 } }` so the ingress stops routing to
+# the pod before it shuts down; without it a rollout can answer 502 for an instant.
+lifecycle: {}
+
 image:
   repository: ""
   tag: "latest"
