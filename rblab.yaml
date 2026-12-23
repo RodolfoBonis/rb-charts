@@ -1,0 +1,13 @@
+# Cadastro na plataforma RbLab. Ligações e tags aparecem em https://lab.rodolfodebonis.com.br
+version: 1
+system:
+  name: bibliotecas
+  title: Bibliotecas
+  description: Código dividido entre os serviços.
+components:
+  - name: rb-charts
+    title: rb-charts
+    description: Chart que publica os apps no cluster.
+    type: library
+    role: publicação
+    tags: [helm, kubernetes]
